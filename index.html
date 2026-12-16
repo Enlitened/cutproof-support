@@ -22,10 +22,20 @@
   <div class="card">
     <h2>What Cutproof Checks Locally on Your Mac</h2>
     <ul>
-      <li><strong>Video (Metal GPU):</strong> 1-frame black gaps, flash frames, freeze runs, edge blanking, VFR, and color tags.</li>
-      <li><strong>Audio (ITU-R BS.1770-4 / EBU R128):</strong> Integrated/Short-Term/Momentary LUFS, LRA, 4x True Peak (dBTP), silence dropouts, and stereo phase correlation.</li>
-      <li><strong>Pro Exports:</strong> DaVinci Resolve EDL, Premiere Pro CSV, Final Cut Pro FCPXML, and Client QC Certificate PDFs with embedded frame thumbnails.</li>
-      <li><strong>Workflow:</strong> Multi-file &amp; folder batch drop, Watch Folder mode, and custom delivery presets.</li>
+      <li><strong>Picture:</strong> black gaps, white flashes, stray and frozen frames, missing frames, black lines at the edges, offline media, rapid flashing, and broadcast levels.</li>
+      <li><strong>Sound:</strong> loudness and loudness range (ITU-R BS.1770 / EBU R128), true peak, clipping, dropouts, silence, silent channels, and stereo phase, on every track.</li>
+      <li><strong>File:</strong> damaged or cut-off exports, frame size, shape and rate, codec, length, and color tags.</li>
+      <li><strong>Loudness fix:</strong> saves a copy at your preset's loudness and true peak. The picture isn't re-encoded, and your original isn't changed.</li>
+      <li><strong>Exports:</strong> markers for DaVinci Resolve (EDL), Premiere Pro (XML) and Final Cut Pro (FCPXML), a CSV list, and PDF certificates.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Getting markers into your editor</h2>
+    <ul>
+      <li><strong>DaVinci Resolve:</strong> in the Media Pool, right-click the timeline and choose Timelines &gt; Import &gt; Timeline Markers from EDL. The timeline should start at the file's own timecode, or at 01:00:00:00 if it has none.</li>
+      <li><strong>Premiere Pro:</strong> choose File &gt; Import and pick the XML. It opens as a sequence with your video and the markers on it.</li>
+      <li><strong>Final Cut Pro:</strong> choose File &gt; Import &gt; XML. Each problem is a to-do marker.</li>
     </ul>
   </div>
 
